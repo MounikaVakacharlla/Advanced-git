@@ -1,2 +1,1 @@
-const appName = "Employee System";
-
+const appName = "HR Management System";
